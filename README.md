@@ -41,14 +41,14 @@ Calendrier, résultats, classements et pronostics de l'esport League of Legends,
 
 <img src="images/locagri.png" alt="LocAgri : page d'accueil avec le bandeau Site de démonstration" width="720">
 
-Place de marché de location de matériel agricole entre professionnels : annonces, réservation, paiement Stripe avec empreinte de caution, avis croisés. Projet de mastère, auto-hébergé ; site de démonstration au contenu fictif, paiement en mode test.
+Place de marché de location de matériel agricole entre professionnels : annonces, réservation, paiement Stripe avec empreinte de caution, avis croisés. Projet de mastère, auto-hébergé ; site de démonstration au contenu fictif, paiement simulé.
 **Stack :** React, TypeScript, NestJS, Prisma, PostgreSQL, Stripe · 198 tests, CI/CD, Docker.
 
 <details>
 <summary><b>Le projet en 7 questions</b></summary>
 
 - **Le besoin.** Le matériel agricole coûte cher et reste inutilisé une bonne partie de l'année. Le louer entre agriculteurs le rentabilise, à condition de pouvoir se faire confiance : profils vérifiés par SIRET, caution, avis croisés.
-- **Le périmètre.** Fixé avant le code dans un document de cadrage versionné : modèle de données (utilisateurs, annonces, réservations, avis, disponibilités), routes de l'API, 13 pages à livrer, charte graphique. Paiement en mode test : pas de clientèle réelle.
+- **Le périmètre.** Fixé avant le code dans un document de cadrage versionné : modèle de données (utilisateurs, annonces, réservations, avis, disponibilités), routes de l'API, 13 pages à livrer, charte graphique. Stripe en mode test, paiement simulé sur la démo en ligne : pas de clientèle réelle.
 - **Les priorités.** Trois phases, chacune rendant la suivante possible : fondations (catalogue, fiche matériel, authentification), transactions (réservation, paiement, tableaux de bord), confiance (avis, profils, dépôt d'annonce, back-office). Sans catalogue, rien à réserver ; sans transaction, rien à évaluer.
 - **L'organisation.** Monorepo TypeScript (pnpm), CI GitHub Actions (lint, typage, tests, build, audit) obligatoire pour fusionner, déploiement continu, versions SemVer taguées et journal des versions (0.1.0 en mai, 1.3.0 en août 2026), Dependabot.
 - **Le contrôle qualité.** 198 tests (135 Jest côté API avec 82 % de couverture, 63 Vitest côté front), cahier de recettes de 53 fiches exécutées en production, TypeScript strict, ESLint sans avertissement, audit d'accessibilité (axe, RGAA 4.1), OWASP Top 10 documenté.

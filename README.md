@@ -9,9 +9,9 @@
 ## Parcours
 
 - **Développeur full-stack chez Dotsafe** (2023 – aujourd'hui) : stage, alternance puis CDD
-  - Floa : applications front-end de la banque en ligne en Vue.js et Joomla, avec une couche BFF en PHP/Symfony, dans une équipe de plus de 6 développeurs
-  - SauvLife : application mobile et back-office qui mettent en relation des sauveteurs citoyens et des victimes d'arrêt cardiaque
-  - Évolutions et corrections en TMA pour 6 clients, dont ESVS, Siblu Villages, YouSchool et French Tech
+  - Banque en ligne : applications front-end en Vue.js et Joomla, avec une couche BFF en PHP/Symfony, dans une équipe de plus de 6 développeurs
+  - Application de secours citoyen : maintenance de l'application mobile et du back-office, qui mettent en relation des sauveteurs bénévoles et des victimes d'arrêt cardiaque
+  - Évolutions et corrections en TMA sur les applications de 6 clients (tourisme, éducation, secteur public…)
 - **Mastère expert en développement full-stack**, Ynov Campus Bordeaux (2024 – 2026, en alternance)
 - **BUT Informatique**, IUT de Bordeaux (2021 – 2024)
 

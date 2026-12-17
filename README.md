@@ -17,6 +17,26 @@
 
 ## Projets phares
 
+### Levain · [en ligne](https://levain.miraki.fr) · [code](https://github.com/donovanbriend/levain)
+
+<img src="images/levain.png" alt="Levain : carnet de commandes, bons à souche rose rangés par heure de retrait, l'un marqué d'un tampon Retirée" width="720">
+
+SaaS de précommandes pour boulangeries artisanales : commandes en ligne, au téléphone et au comptoir réunies dans un seul carnet, fournée du lendemain calculée, boutique en ligne par boulangerie. Démo avec une boulangerie fictive, régénérée chaque nuit.
+**Stack :** React, TypeScript, NestJS, PostgreSQL (Row-Level Security), Docker · 20 tests sur Postgres en WebAssembly.
+
+<details>
+<summary><b>Le projet en 7 questions</b></summary>
+
+- **Le besoin.** Mes parents sont boulangers-pâtissiers : je connais le carnet papier des fêtes et les quantités recomptées à la main la veille. Confrontée au terrain, l'idée ne répondait pas à une vraie douleur chez eux : Levain est donc un projet vitrine assumé, sans clients revendiqués.
+- **Le périmètre.** Une V1 montrable en entier : inscription en libre-service avec données isolées par boulangerie, catalogue avec formats, boutique avec créneaux de retrait, carnet du jour, fournée imprimable. Acompte en ligne, SMS et abonnement repoussés à la V2.
+- **Les priorités.** D'abord ce qui fait un SaaS (schéma multi-boulangeries sous RLS, authentification), puis le métier (créneaux avec capacité et délai, commandes en ligne et au téléphone, fournée), enfin la démonstration (boulangerie fictive qui suit la saison).
+- **L'organisation.** Dépôt public avec ses règles écrites (CLAUDE.md), qui encadrent aussi le développement assisté par IA ; lancement sans Docker ni Postgres (`npm run dev`) ; script de déploiement qui refuse de partir hors de `main` ou si un test échoue.
+- **Le contrôle qualité.** 20 tests d'API sur un vrai moteur PostgreSQL (PGlite), dont des tests qui interrogent la base sous le rôle applicatif pour prouver l'isolation ; parcours complets ; revue de chaque écran en capture, ordinateur et mobile.
+- **Les difficultés.** Garder la boulangerie courante attachée à une seule requête malgré le pool de connexions (`set_config` local à la transaction) ; empêcher deux clients de prendre la dernière place d'un créneau (verrou de ligne sur un compteur) ; des pages blanches au premier lancement, causées par une directive CSP qui forçait le HTTPS.
+- **Avec le recul.** Un vrai test au comptoir pendant les fêtes reste à faire ; un générateur de requêtes typées (Kysely) attraperait à la compilation des erreurs que seuls les tests voient ; la suite logique est l'acompte en ligne.
+
+</details>
+
 ### recall.gg · [en ligne](https://recall.miraki.fr) · [code](https://github.com/donovanbriend/recallgg)
 
 <img src="images/recall.png" alt="recall.gg : onglet Équipes, cartes d'équipes aux couleurs des logos" width="720">

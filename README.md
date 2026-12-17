@@ -59,7 +59,7 @@ Place de marché de location de matériel agricole entre professionnels : annonc
 
 ### Levain · en cours, pas encore hébergé · [code](https://github.com/donovanbriend/levain)
 
-<img src="images/levain.png" alt="Levain : carnet de commandes, bons à souche rose rangés par heure de retrait, l'un marqué d'un tampon Retirée" width="720">
+<img src="images/levain.png" alt="Levain : carnet de commandes sur ordinateur, boutique en ligne sur mobile et feuille de fournée imprimée" width="720">
 
 SaaS de précommandes pour boulangeries artisanales : commandes en ligne, au téléphone et au comptoir réunies dans un seul carnet, fournée du lendemain calculée, boutique en ligne par boulangerie.
 **Stack :** React, TypeScript, NestJS, PostgreSQL (Row-Level Security), Docker · 20 tests sur Postgres en WebAssembly.
